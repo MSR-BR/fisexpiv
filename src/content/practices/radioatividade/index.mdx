@@ -27,6 +27,22 @@ import LatexInline from "../../../components/ui/LatexInline.astro";
 
 <PracticeSection id="introducao-teorica" title="Introdução teórica">
   <p>
+    Diferentes tipos de radiação interagem de maneiras distintas com a matéria. Partículas alfa e beta são carregadas;
+    raios gama e raios X são fótons; nêutrons não têm carga elétrica e produzem ionização indiretamente. A figura
+    compara qualitativamente sua penetração em alguns materiais.
+  </p>
+  <figure>
+    <img
+      src="/fisexpiv/images/radioatividade-tipos-radiacao.png"
+      alt="Comparação esquemática da penetração de radiações alfa, beta, gama, raios X e nêutrons através de papel, alumínio, chumbo e água ou concreto"
+    />
+    <figcaption>
+      Tipos de radiação e exemplos de blindagem (arte identificada na imagem como @mathemetica). O esquema é qualitativo:
+      a atenuação depende da energia da radiação, do material e de sua espessura; nenhuma barreira indicada garante bloqueio absoluto.
+      Nesta prática, estudamos a atenuação da radiação gama.
+    </figcaption>
+  </figure>
+  <p>
     Nesta prática, uma fonte de <LatexInline expression={String.raw`^{137}\mathrm{Cs}`} /> e um contador Geiger-Müller permitem
     estudar raios gama. O detector registra <strong>contagens</strong> em um intervalo de tempo, não a energia de cada fóton.
     Para intervalos de duração <LatexInline expression={String.raw`t`} /> iguais, a taxa de contagens corrigida pelo fundo serve

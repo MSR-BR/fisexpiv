@@ -21,6 +21,10 @@ const practicePdfs = [
   { slug: "radiacao-termica", output: "radiacao-termica.pdf" },
   { slug: "stefan-boltzmann", output: "stefan-boltzmann.pdf" },
   { slug: "efeito-fotoeletrico", output: "efeito-fotoeletrico.pdf" },
+  { slug: "espectroscopia", output: "espectroscopia.pdf" },
+  { slug: "difracao", output: "difracao.pdf" },
+  { slug: "diodos", output: "diodos.pdf" },
+  { slug: "radioatividade", output: "radioatividade.pdf" },
 ];
 
 const contentTypes = {
@@ -28,7 +32,10 @@ const contentTypes = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
+  ".jpeg": "image/jpeg",
+  ".jpg": "image/jpeg",
   ".pdf": "application/pdf",
+  ".png": "image/png",
   ".svg": "image/svg+xml",
   ".txt": "text/plain; charset=utf-8",
   ".woff2": "font/woff2",
@@ -47,7 +54,9 @@ function createStaticServer(rootDir) {
     try {
       const requestUrl = new URL(request.url ?? "/", "http://127.0.0.1");
       const pathname = decodeURIComponent(requestUrl.pathname);
-      const normalizedPath = pathname.endsWith("/") ? `${pathname}index.html` : pathname;
+      const basePath = `/${path.basename(projectRoot)}`;
+      const sitePathname = pathname.startsWith(`${basePath}/`) ? pathname.slice(basePath.length) : pathname;
+      const normalizedPath = sitePathname.endsWith("/") ? `${sitePathname}index.html` : sitePathname;
       const absolutePath = path.resolve(rootDir, `.${normalizedPath}`);
 
       if (!absolutePath.startsWith(rootDir)) {

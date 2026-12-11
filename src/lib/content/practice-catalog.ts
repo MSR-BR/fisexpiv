@@ -86,7 +86,8 @@ export const practiceCatalog: PracticeCatalogItem[] = [
     materialStatus: "Roteiro reestruturado e pronto para revisão em aula",
     sourceStatus: "Apostila da disciplina, folhas de laboratório e roteiro do simulador",
     availableMaterials: ["roteiro completo", "tabelas de aquisição", "orientação de relatório", "simulador externo"],
-    plannedMaterials: ["PDF final após a revisão do conteúdo"],
+    plannedMaterials: ["ajustes finos após uso em aula"],
+    pdfDownloadPath: "/downloads/praticas/espectroscopia.pdf",
   },
   {
     slug: "difracao",
@@ -99,7 +100,8 @@ export const practiceCatalog: PracticeCatalogItem[] = [
     materialStatus: "Roteiro reestruturado e pronto para revisão em aula",
     sourceStatus: "Apostila e folhas do Laboratório 7, figuras fornecidas e simulador da UFC",
     availableMaterials: ["roteiro completo", "tabelas de aquisição", "orientação de relatório", "simulador externo"],
-    plannedMaterials: ["PDF final após a revisão do conteúdo"],
+    plannedMaterials: ["ajustes finos após uso em aula"],
+    pdfDownloadPath: "/downloads/praticas/difracao.pdf",
   },
   {
     slug: "diodos",
@@ -112,7 +114,8 @@ export const practiceCatalog: PracticeCatalogItem[] = [
     materialStatus: "Roteiro revisado com foco em diodo semicondutor, pronto para revisão em aula",
     sourceStatus: "Lab8.pdf fornecido para a prática",
     availableMaterials: ["roteiro completo", "tabelas de aquisição", "orientação de relatório"],
-    plannedMaterials: ["PDF final após a revisão do conteúdo"],
+    plannedMaterials: ["ajustes finos após uso em aula"],
+    pdfDownloadPath: "/downloads/praticas/diodos.pdf",
   },
   {
     slug: "radioatividade",
@@ -125,7 +128,8 @@ export const practiceCatalog: PracticeCatalogItem[] = [
     materialStatus: "Roteiro simplificado, pronto para revisão em aula",
     sourceStatus: "Apostila e folhas de manipulação do Laboratório 8",
     availableMaterials: ["roteiro completo", "tabelas de aquisição", "orientação de relatório"],
-    plannedMaterials: ["PDF final após a revisão do conteúdo"],
+    plannedMaterials: ["ajustes finos após uso em aula"],
+    pdfDownloadPath: "/downloads/praticas/radioatividade.pdf",
   },
 ];
 

@@ -119,7 +119,7 @@ const pdfDownloadPath = practiceMeta?.pdfDownloadPath
     <header class="practice-header">
       <h1 class="practice-header__title">{title}</h1>
 
-      {sectionLinks.length > 0 ? (
+      {sectionLinks.length > 0 || pdfDownloadPath ? (
         <nav class="practice-outline" aria-label="Seções da prática">
           {sectionLinks.map((section) => (
             <a class="practice-outline__link" href={`#${section.id}`}>{section.label}</a>
